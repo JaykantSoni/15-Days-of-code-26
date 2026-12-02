@@ -498,6 +498,10 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 
 ## PART-3
 
+    --- 
+
+## DAY-1(3 Dec)
+
 1. Revise HTML , CSS and JAVASCRIPT 
 
 2. Build a Number Guessing Game using HTML, CSS and JavaScript
