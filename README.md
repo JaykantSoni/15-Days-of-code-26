@@ -490,3 +490,17 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 
 3. Solved leetcode problem - 135. Candy
    https://leetcode.com/problems/candy/description/
+
+
+
+     ---
+     ---
+
+## PART-3
+
+1. Revise HTML , CSS and JAVASCRIPT 
+
+2. Build a Number Guessing Game using HTML, CSS and JavaScript
+   https://jaykantsoni.github.io/Guess-Number-Game/
+
+3. Gave codechef contest Starters 267 solved 3 questions of it 
