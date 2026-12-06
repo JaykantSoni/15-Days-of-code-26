@@ -498,7 +498,6 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 
 ## PART-3
 
-    --- 
 
 ## DAY-1(3 Dec)
 
@@ -508,3 +507,12 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
    https://jaykantsoni.github.io/Guess-Number-Game/
 
 3. Gave codechef contest Starters 267 solved 3 questions of it 
+
+     ---
+
+## DAY-2(6 Dec)
+
+1. Gave leetcode weekly contest solved 1 and 3 questions of the contest 
+
+2. Learned about async , Api request , promise in javascript 
+   https://www.youtube.com/watch?v=_TjtAyMkiTI
