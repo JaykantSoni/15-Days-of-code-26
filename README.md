@@ -513,6 +513,24 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 ## DAY-2(6 Dec)
 
 1. Gave leetcode weekly contest solved 1 and 3 questions of the contest 
+   https://leetcode.com/contest/weekly-contest-531/
+2. Learned about async , Api request , promise in javascript 
+   https://www.youtube.com/watch?v=_TjtAyMkiTI
+
+        ---
+
+## DAY-3(7 Dec)
+
+1. Gave codechef DSA codechef 032 contest solved 4 questions completely 
+   https://www.codechef.com/DSAMONDAY032
 
 2. Learned about async , Api request , promise in javascript 
    https://www.youtube.com/watch?v=_TjtAyMkiTI
+
+     ---
+
+## DAY-4(8 Dec)
+
+1. Revised graphs transversal through striver BFS , DFS , number of provinces , no of islands
+
+2. Worked on my portfolio website currently making its basic structure and adding css
