@@ -532,5 +532,7 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 ## DAY-4(8 Dec)
 
 1. Revised graphs transversal through striver BFS , DFS , number of provinces , no of islands
-
+   https://leetcode.com/problems/number-of-provinces/description/
+   https://leetcode.com/problems/number-of-islands/description/
+   
 2. Worked on my portfolio website currently making its basic structure and adding css
