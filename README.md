@@ -534,5 +534,121 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 1. Revised graphs transversal through striver BFS , DFS , number of provinces , no of islands
    https://leetcode.com/problems/number-of-provinces/description/
    https://leetcode.com/problems/number-of-islands/description/
-   
+
 2. Worked on my portfolio website currently making its basic structure and adding css
+
+     ---
+
+## DAY-5(9 Dec)
+1. Solved 733. Flood Fill problem on leetcode
+   https://leetcode.com/problems/flood-fill/description/
+
+2. 2295. Replace Elements in an Array
+   https://leetcode.com/problems/replace-elements-in-an-array/description/
+
+3. Gave codechef contest Starters 268
+   https://www.codechef.com/START268D?order=desc&sortBy=successful_submissions
+
+     ---
+
+## DAY-6(10 Dec)
+
+1. 994. Rotting Oranges
+   https://leetcode.com/problems/rotting-oranges/description/
+
+2. 3732. Maximum Product of Three Elements After One Replacement
+   https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/description/
+
+3. Started react from chai aur code 
+   https://youtu.be/vz1RlUyrc3w
+   https://youtu.be/k3KqQvywToE
+
+     ---
+
+## DAY-7(11 Dec)
+
+1. 542. 01 Matrix
+   https://leetcode.com/problems/01-matrix/description/
+
+2. 130. Surrounded Regions
+   https://leetcode.com/problems/surrounded-regions/description/
+
+3. Doing css in portfolio website made project , skill , contact page
+
+     ---
+
+## DAY-8(12 Dec)
+
+1. 1020. Number of Enclaves
+   https://leetcode.com/problems/number-of-enclaves/description/
+
+2. 4132. Valid Prefix Sum Rearrangement
+   https://leetcode.com/problems/valid-prefix-sum-rearrangement/description/
+
+3. Watching lectures of react 
+   https://youtu.be/yNbnA5pryMg
+
+     ---
+
+## DAY-9(13 Dec)
+
+1. Gave leetcode weekly contest 
+   https://leetcode.com/contest/weekly-contest-532/
+
+2. 4139. Longest Subsequence With Prime Differences I
+   https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/description/
+
+3. 4140. Count Pairs With Equal Digit Sum and Index Gap
+   https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/description/
+
+     ---
+
+## DAY-10(14 Dec)
+
+1. Gave codechef  Monday Munch - DSA Challenge 033 (Rated)
+   https://www.codechef.com/DSAMONDAY033
+
+2. Gave codeforces contest div -2 
+   https://codeforces.com/contest/2293
+
+3. 4141. Longest Subsequence With Prime Differences II
+   https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/description/
+
+     ---
+
+## DAY-11(15 Dec)
+
+1. 1844. Replace All Digits with Characters
+   https://leetcode.com/problems/replace-all-digits-with-characters/description/
+
+2. 785. Is Graph Bipartite?
+   https://leetcode.com/problems/is-graph-bipartite/description/
+
+3. 1992. Find All Groups of Farmland 
+   https://leetcode.com/problems/find-all-groups-of-farmland/description/
+
+4. Gave codeforces contest div 2 
+   https://codeforces.com/contest/2297
+
+     ---
+
+## DAY-12(16 Dec)
+
+1. 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element
+   https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/description/
+
+2. 724. Find Pivot Index
+   https://leetcode.com/problems/find-pivot-index/description/
+
+3. 802. Find Eventual Safe States
+   https://leetcode.com/problems/find-eventual-safe-states/description/
+
+4. 207. Course Schedule
+   https://leetcode.com/problems/course-schedule/description/
+
+5. Gave codechef contest Starters 269(Rated)
+   https://www.codechef.com/START269D
+
+6. Watched react lectures
+   https://youtu.be/kAOuj6o7Kxs
+   https://youtu.be/lI7IIOWM0Mo
